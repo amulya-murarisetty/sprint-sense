@@ -1,5 +1,7 @@
 # SprintSense
 
+https://sprint-sense.netlify.app/
+
 A web app that helps project managers spot sprint tasks likely to finish late, see why, plan actions and share a status report.
 MAI104 AI Project Management, Group 8.
 
