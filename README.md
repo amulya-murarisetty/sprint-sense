@@ -37,6 +37,21 @@ samples/                Jira-format CSVs to import into the app
 build.py                step 3: builds dist/ from app/ and data/
 dist/                   built app (ready to use)
 ```
+## Original Data Source
+
+The original data was obtained from the [TAWOS dataset](https://github.com/SOLAR-group/TAWOS).
+
+The prepared dataset (Final_Sprint_Dataset.csv) and Sprint.csv are available in the ml/input/ folder.
+
+Due to their large file sizes, Issue.csv and Change_Log.csv are not included in this repository.
+
+To reproduce the full data preparation process:
+
+1. Download the original TAWOS database from the official repository.
+2. Import the database into MySQL.
+3. Export the Issue, Sprint and Change_Log tables as CSV files.
+4. Place the CSV files in the input location specified in the combined Jupyter notebook.
+5. Run the data preparation and modelling sections of the notebook.
 
 ## Rebuild from scratch
 ```
